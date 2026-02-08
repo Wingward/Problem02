@@ -13,7 +13,7 @@ export default function Discussions() {
   const [discussions] = useState(MOCK_DISCUSSIONS);
 
   return (
-    <ul className='discussions divide-y divide-gray-100'>
+    <ul>
       {discussions.map((item) => (
         <Discussion key={item.id} discussion={item} />
       ))}
